@@ -11,7 +11,7 @@ function draw(){
   var o=(s*.9).toFixed(3);sh[0].style.opacity=o;sh[1].style.opacity=o;
   /* shadow on the ground narrows as the card turns, drops and softens as it lifts */
   g.style.transform='translateY('+(w*(.045+s*.07)).toFixed(1)+'px) scaleX('+(.1+.9*k).toFixed(3)+') scale('+(1+s*.06).toFixed(3)+')';
-  g.style.opacity=(.55-.3*s).toFixed(3);
+  g.style.opacity=(.85-.4*s).toFixed(3);
 }
 function step(now){var p=Math.min(1,(now-t0)/D);a=from+(to-from)*ease(p);draw();
   if(p<1)requestAnimationFrame(step);else{run=false;a=to;draw();}}
